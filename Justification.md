@@ -6,7 +6,7 @@ Default justification is left, but Paper allows for the full range of justificat
 Justification applies only to text, so it makes sense to apply it to text-based tags. It is also inherited, so you can apply it to any tag in order to propagate a specific justification to all text that is contained in that tag, regardless of its depth in the DOM tree. Overriding a value is simply a matter of specifying a different justification style.
 
 ## Usage
-Justification is considered a specialization (see [Basic concepts](BasicConcepts#specialization)), so it is handled through classes.
+Justification is considered a specialization (see [Basic concepts - Specialization](BasicConcepts#specialization)), so it is handled through classes.
 
 ### Justification classes
 - #### Left justification
