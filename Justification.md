@@ -55,3 +55,5 @@ In this example all text in the page is right-aligned, unless overridden.
   <p>This paragraph is right-aligned through inheritance</p>
 </body>
 ```
+
+[Live examples](https://cibboy.github.io/Paper/justification.html)
