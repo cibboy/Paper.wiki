@@ -15,7 +15,11 @@ Definition lists are rendered through a variation of the typical dictionary styl
 Nested ordered and unordered lists are taken care of.
 
 ## Usage
+Using lists in Paper is just a matter of using the dedicated tags. With the exception of ordered lists, there is no specialization dedicated to lists.
+
 ### Types
+- #### Unordered lists
+  Unordered lists are rendered with a custom bullet point, using the character ».
 
 ### Variants
 
