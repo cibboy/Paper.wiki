@@ -1,5 +1,5 @@
 # Welcome to Paper
-Here you will find information how to use Paper for styling websites as if they were printed books.
+Here you will find information on how to use Paper for styling websites as if they were printed books.
 
 ## Getting started
 Paper is a Cascading Style Sheet (CSS) used to restyle basic html to resemble printed books. It based on very light sass in order to enable color variations. You can download or clone the repository, compile your version of the css and plug it into your page. Compilation of sass is available online without any additional executables (see, for example, http://beautifytools.com/scss-compiler.php).
