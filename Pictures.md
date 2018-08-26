@@ -1,0 +1,28 @@
+# Pictures
+
+## Introduction
+Pictures are shown with the traditional `img` tag, and no special styling is applied. There are, however, specification classes (and a special tag case) to handle variations, such as image inlining, centering, applying a shadow or a caption.
+
+## Usage
+- #### Traditional pictures
+  Traditional pictures are shown using the `img` tag.
+  ##### Example
+
+- #### Inline pictures
+  Inline pictures are shown using the specification class `inline`.
+  ##### Example
+
+- #### Shadowed pictures
+  Pictures can be applied a mild shadow using the specification class `shadowed`.
+  ##### Example
+
+- #### Centered pictures
+  Pictures can be centered in their container using the generic specification class `centered`.
+  ##### Example
+
+- #### Captioned pictures
+  Pictures with captions need a special attention. They require to be encapsulated in the `figure` tag, whereas the caption itself requires the `figcaption` tag alongside the `img` tag. Captioned pictures can be shadowed and/or centered. If centered, the caption itself will follow the picture margin.
+  ##### Example
+
+## Live examples
+[Live examples](https://cibboy.github.io/Paper/pictures.html)
