@@ -12,9 +12,14 @@ Paper provides basic responsiveness to adapt content to several screen sizes.
 
 The fonts included are released under the [Open Font License](http://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL_web).
 
+## General styling
+Paper provides a very limited set of styling classes (see [Basic concepts - Specialization](BasicConcepts#specialization)), used as helpers.
+- [Justification](Justification)
+- [Centering](Centering)
+- [Captions](Captions)
+
 ## Styled components
 Paper is not as component-rich as other frameworks. Paper provides styling of basic html tags to provide a consistent, easily readable way of presenting written content.
-- [Justification](Justification)
 - [Headers](Headers)
 - [Paragraphs](Paragraphs)
 - [Lists](Lists)
