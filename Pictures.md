@@ -40,7 +40,7 @@ Pictures are shown with the traditional `img` tag, and no special styling is app
   <figure>
     <img src="picture.jpg" />
     <figcaption>Picture caption</figcaption>
-  <figcaption>
+  </figure>
   ```
   ##### Example
   Shadowed, centered picture with caption.
@@ -48,7 +48,7 @@ Pictures are shown with the traditional `img` tag, and no special styling is app
   <figure>
     <img src="picture.jpg" class="shadowed centered" />
     <figcaption>Picture caption</figcaption>
-  <figcaption>
+  </figure>
   ```
 
 ## Live examples
