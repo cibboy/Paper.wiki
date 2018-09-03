@@ -38,4 +38,4 @@ Furthermore, on wider screens, the whole body of the document (`body` tag) can b
   ```
 
 ## Live examples
-[Live examples](https://cibboy.github.io/Paper/centering.html)
+[Live examples](https://cibboy.github.io/Paper)
