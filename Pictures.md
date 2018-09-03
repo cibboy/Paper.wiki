@@ -45,8 +45,8 @@ Pictures are shown with the traditional `img` tag, and no special styling is app
   ##### Example
   Shadowed, centered picture with caption.
   ```html
-  <figure>
-    <img src="picture.jpg" class="shadowed centered captioned" />
+  <figure class="centered">
+    <img src="picture.jpg" class="shadowed captioned" />
     <figcaption>Picture caption</figcaption>
   </figure>
   ```
