@@ -37,4 +37,4 @@ Quotes come in two flavors:
   ```
 
 ## Live examples
-[Live examples](https://cibboy.github.io/Paper/quotes.html)
+[Live examples](https://cibboy.github.io/Paper/#/quotes)
