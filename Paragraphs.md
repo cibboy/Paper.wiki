@@ -23,4 +23,4 @@ Indented paragraphs require the `indent` class.
 ```
 
 ## Live examples
-[Live examples](https://cibboy.github.io/Paper/paragraphs.html)
+[Live examples](https://cibboy.github.io/Paper/#/paragraphs)
