@@ -122,4 +122,4 @@ Nested lists require no particular attention beyond correct tag nesting. Proper 
 ```
 
 ## Live examples
-[Live examples](https://cibboy.github.io/Paper/lists.html)
+[Live examples](https://cibboy.github.io/Paper/#/lists)
