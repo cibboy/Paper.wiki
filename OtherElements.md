@@ -20,7 +20,7 @@ There are several other elements styled in Paper, although perhaps less frequent
   Abbreviations are encased in the `abbr` tag for proper styling.
   ##### Example
   ```html
-  <p>We all enjoy <abbr title="Hypertext Markup Language">HTML</abbr>!</p>
+  <p>We are all fans of <abbr title="Hypertext Markup Language">HTML</abbr>!</p>
   ```
 
 - #### Subscripts and superscripts
