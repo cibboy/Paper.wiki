@@ -18,4 +18,4 @@ To use the other types of captions, see their respective pages.
 ```
 
 ## Live examples
-[Live examples](https://cibboy.github.io/Paper/captions.html)
+[Live examples](https://cibboy.github.io/Paper/#/otherelements)
