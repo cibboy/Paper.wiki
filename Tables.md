@@ -74,4 +74,4 @@ A complete table with header (centered text), footer and caption. The table itse
 ```
 
 ## Live examples
-[Live examples](https://cibboy.github.io/Paper/tables.html)
+[Live examples](https://cibboy.github.io/Paper/#/tables)
