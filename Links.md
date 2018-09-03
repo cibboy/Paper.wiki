@@ -11,4 +11,4 @@ Use the `a` tag for links.
 ```
 
 ## Live examples
-[Live examples](https://cibboy.github.io/Paper/links.html)
+[Live examples](https://cibboy.github.io/Paper/#/links)
