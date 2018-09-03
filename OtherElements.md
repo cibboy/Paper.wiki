@@ -48,4 +48,4 @@ There are several other elements styled in Paper, although perhaps less frequent
   ```
 
 ## Live examples
-[Live examples](https://cibboy.github.io/Paper/otherelements.html)
+[Live examples](https://cibboy.github.io/Paper/#/otherelements)
