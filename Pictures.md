@@ -33,12 +33,12 @@ Pictures are shown with the traditional `img` tag, and no special styling is app
   ```
 
 - #### Captioned pictures
-  Pictures with captions require special attention. They require to be encapsulated in the `figure` tag, whereas the caption itself requires the `figcaption` tag alongside the `img` tag. Captioned pictures can be shadowed and/or centered. If centered, the caption itself will follow the picture margin.
+  Pictures with captions require special attention. They require to be encapsulated in the `figure` tag, whereas the caption itself requires the `figcaption` tag alongside the `img` tag, which need the `captioned` specialization class. Captioned pictures can be shadowed and/or centered. If centered, the caption itself will follow the picture margin.
   ##### Example
   Standard picture with caption.
   ```html
   <figure>
-    <img src="picture.jpg" />
+    <img src="picture.jpg" class="captioned" />
     <figcaption>Picture caption</figcaption>
   </figure>
   ```
@@ -46,7 +46,7 @@ Pictures are shown with the traditional `img` tag, and no special styling is app
   Shadowed, centered picture with caption.
   ```html
   <figure>
-    <img src="picture.jpg" class="shadowed centered" />
+    <img src="picture.jpg" class="shadowed centered captioned" />
     <figcaption>Picture caption</figcaption>
   </figure>
   ```
