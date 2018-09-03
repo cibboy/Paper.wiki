@@ -29,4 +29,4 @@ Special tag `kbd` is to be used for inline code, and it renders with the same fo
   ```
 
 ## Live examples
-[Live examples](https://cibboy.github.io/Paper/code.html)
+[Live examples](https://cibboy.github.io/Paper/#/code)
