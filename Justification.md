@@ -57,4 +57,4 @@ In this example all text in the page is right-aligned, unless overridden.
 ```
 
 ## Live examples
-[Live examples](https://cibboy.github.io/Paper/justification.html)
+[Live examples](https://cibboy.github.io/Paper/#/paragraphs)
