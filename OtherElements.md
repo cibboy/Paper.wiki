@@ -9,9 +9,9 @@ There are several other elements styled in Paper, although perhaps less frequent
   ##### Example
   ```html
   <address>
-    Name: John
-    Surname: Doe
-    Home address: Somewhere on Mars
+    Name: John<br>
+    Surname: Doe<br>
+    Home address: Somewhere on Mars<br>
     Website: <a href="https://example.com">example.com</a>
   </address>
   ```
