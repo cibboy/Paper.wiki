@@ -9,4 +9,4 @@ Traditional headers, `h1` through `h6`, are styled in Paper.
 There is no special use for headers. Just use the traditional `h1` through `h6` tags.
 
 ## Live examples
-[Live examples](https://cibboy.github.io/Paper/headers.html)
+[Live examples](https://cibboy.github.io/Paper/#/headers)
