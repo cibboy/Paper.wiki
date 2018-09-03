@@ -52,4 +52,4 @@ Pictures are shown with the traditional `img` tag, and no special styling is app
   ```
 
 ## Live examples
-[Live examples](https://cibboy.github.io/Paper/pictures.html)
+[Live examples](https://cibboy.github.io/Paper/#/pictures)
